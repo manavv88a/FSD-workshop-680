@@ -1,0 +1,11 @@
+[
+  {
+    "id": 1,
+    "studentName": "Krishna",
+    "email": "krishna.25b01010464@abes.ac.in",
+    "category": "Technology",
+    "description": "Unable to login to my account",
+    "priority": "Medium",
+    "createdAt": "2026-09-28T06:20:41.820Z"
+  }
+]
